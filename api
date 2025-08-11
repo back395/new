@@ -1,0 +1,3 @@
+shivam--   $env:GEMNI_API_KEY="AIzaSyAniBCKx4Q75297V2sTSgmYxQQQIbrs_es"
+ritesh--   $env:GEMNI_API_KEY="AIzaSyDXd9jqlb6aPJkLZ1qkljf8JdHrzNRPyaY"
+npm install -g @google/gemini-cli 
